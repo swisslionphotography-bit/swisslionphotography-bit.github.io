@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://swisslionphotography-bit.github.io/sitemap.xml
